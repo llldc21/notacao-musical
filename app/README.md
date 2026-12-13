@@ -31,11 +31,10 @@ A publishable key é pública por desenho e pode ir para o cliente.
 
 Em **Authentication → URL Configuration**:
 
-- **Site URL**: a URL onde o app roda (produção).
-- **Redirect URLs**: inclua todas as origens usadas, com barra no final:
-  - `http://localhost:5199/` (harness e2e)
-  - `http://localhost:5173/` (dev)
-  - a URL de produção (ex.: `https://cifras.exemplo.com/`)
+- **Site URL**: `https://llldc21.github.io/notacao-musical/`
+- **Redirect URLs**: `https://llldc21.github.io/notacao-musical/`
+  - Só para desenvolver localmente, adicione também `http://localhost:5173/`
+    e `http://localhost:5199/`.
 
 O login é por **magic link** (`signInWithOtp`, sem senha). O app usa o fluxo
 **PKCE** para não conflitar com o HashRouter: o link traz `?code=...` e deve ser
