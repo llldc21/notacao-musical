@@ -1,0 +1,32 @@
+/*
+ * Tema escuro de palco.
+ * Aplicado por `data-theme="stage"` no container do modo performance.
+ * O layout do palco fica em features/performance/PerformanceView.module.css.
+ */
+
+[data-theme="stage"] {
+  color-scheme: dark;
+
+  --bg: #000000;
+  --bg-elevated: #111113;
+  --bg-secondary: #1a1a1d;
+  --bg-tertiary: #26262a;
+  --bg-grouped: #000000;
+
+  --text: #ffffff;
+  --text-secondary: #c7c7cc;
+  --text-tertiary: #8e8e93;
+
+  --separator: rgba(255, 255, 255, 0.18);
+  --separator-strong: rgba(255, 255, 255, 0.32);
+  --fill: rgba(255, 255, 255, 0.1);
+  --fill-strong: rgba(255, 255, 255, 0.18);
+  --fill-subtle: rgba(255, 255, 255, 0.05);
+
+  --accent: #0a84ff;
+  --accent-hover: #409cff;
+  --accent-soft: rgba(10, 132, 255, 0.24);
+  --danger: #ff453a;
+  --success: #30d158;
+  --warning: #ffd60a;
+}

@@ -1,0 +1,100 @@
+.chip {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 2px;
+  padding: 8px 12px;
+  border: 1.5px solid transparent;
+  border-radius: var(--radius-sm);
+  background: var(--fill-subtle);
+  color: var(--text);
+  font-family: inherit;
+  line-height: 1;
+  text-align: left;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.interactive {
+  cursor: pointer;
+  min-height: var(--tap-min);
+  transition: background-color var(--transition-fast),
+    transform var(--transition-fast);
+}
+.interactive:active {
+  transform: scale(0.96);
+}
+
+.primary {
+  font-weight: var(--font-weight-bold);
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+.secondary {
+  color: var(--text-secondary);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: -0.01em;
+}
+
+.warningText {
+  margin-top: 2px;
+  color: var(--warning);
+  font-size: 0.6875em;
+  font-weight: var(--font-weight-semibold);
+}
+
+.invalid {
+  border-color: var(--danger);
+  background: var(--danger-soft);
+}
+.invalid .primary,
+.invalid .secondary {
+  color: var(--danger);
+}
+
+.warning {
+  border-color: var(--warning);
+}
+
+/*
+ * Tamanhos em `em`: o modo palco muda a fonte-base do conteudo
+ * (useFitScreen) e os acordes acompanham. No editor a base e 16px,
+ * entao os valores equivalem aos antigos em px.
+ */
+.sm {
+  padding: 4px 8px;
+}
+.sm .primary {
+  font-size: 1em;
+}
+.sm .secondary {
+  font-size: 0.6875em;
+}
+
+.md .primary {
+  font-size: 1.375em;
+}
+.md .secondary {
+  font-size: 0.8125em;
+}
+
+.lg {
+  padding: 10px 16px;
+}
+.lg .primary {
+  font-size: 1.875em;
+}
+.lg .secondary {
+  font-size: 1em;
+}
+
+.xl {
+  padding: 12px 20px;
+}
+.xl .primary {
+  font-size: 2.75em;
+}
+.xl .secondary {
+  font-size: 1.25em;
+}

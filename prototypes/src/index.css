@@ -1,0 +1,74 @@
+@import 'tailwindcss';
+
+:root {
+  --stage-bg: #08090b;
+  --stage-panel: #14161a;
+  --stage-line: #262a31;
+  --stage-text: #f5f6f7;
+  --stage-dim: #a6acb8;
+  --stage-accent: #ffd166;
+  --stage-accent-ink: #191400;
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #111214;
+  color: var(--stage-text);
+  font-family:
+    ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  font: inherit;
+}
+
+.stage-surface {
+  background: var(--stage-bg);
+  color: var(--stage-text);
+}
+
+.chord-primary {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.chord-secondary {
+  color: var(--stage-dim);
+  font-weight: 600;
+}
+
+/* Rolagem do palco: barra fina e visível quando há overflow. */
+.stage-scroll {
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: #4b515c transparent;
+}
+.stage-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.stage-scroll::-webkit-scrollbar-thumb {
+  background: #4b515c;
+  border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

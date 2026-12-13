@@ -1,0 +1,148 @@
+/*
+ * Design tokens - app de notacao musical
+ * Base: iOS / Apple. Paleta oficial de sistema, cantos arredondados,
+ * alvos de toque grandes. Dark mode automatico por prefers-color-scheme.
+ */
+
+:root {
+  color-scheme: light dark;
+
+  /* --- Paleta iOS --- */
+  --ios-blue: #0a84ff;
+  --ios-green: #34c759;
+  --ios-red: #ff3b30;
+  --ios-orange: #ff9f0a;
+  --ios-yellow: #ffd60a;
+  --ios-purple: #bf5af2;
+  --ios-pink: #ff375f;
+  --ios-teal: #64d2ff;
+  --ios-indigo: #5e5ce6;
+
+  /* --- Superficies (tema claro) --- */
+  --bg: #f2f2f7;
+  --bg-elevated: #ffffff;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #e5e5ea;
+  --bg-grouped: #f2f2f7;
+  --bg-overlay: rgba(0, 0, 0, 0.4);
+
+  /* --- Texto --- */
+  --text: #1c1c1e;
+  --text-secondary: #5f5f64;
+  --text-tertiary: #6e6e73;
+  --text-on-accent: #ffffff;
+
+  /* --- Linhas e preenchimentos --- */
+  --separator: rgba(60, 60, 67, 0.18);
+  --separator-strong: rgba(60, 60, 67, 0.32);
+  --fill: rgba(120, 120, 128, 0.16);
+  --fill-strong: rgba(120, 120, 128, 0.26);
+  --fill-subtle: rgba(120, 120, 128, 0.08);
+
+  /* --- Cores semanticas --- */
+  --accent: #0066cc;
+  --accent-hover: #0055b3;
+  --accent-soft: rgba(0, 102, 204, 0.14);
+  --danger: #b3261e;
+  --danger-soft: rgba(255, 59, 48, 0.14);
+  --success: var(--ios-green);
+  --success-soft: rgba(52, 199, 89, 0.16);
+  --warning: var(--ios-orange);
+  --warning-soft: rgba(255, 159, 10, 0.16);
+
+  /* --- Raios --- */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* --- Espacamento --- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* --- Tipografia --- */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI",
+    Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Consolas,
+    "Liberation Mono", monospace;
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 22px;
+  --font-size-2xl: 28px;
+  --font-size-3xl: 34px;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --line-height-tight: 1.15;
+  --line-height-normal: 1.45;
+
+  /* --- Alvos de toque --- */
+  --tap-min: 48px;
+  --tap-comfortable: 56px;
+  --tap-large: 64px;
+
+  /* --- Sombras --- */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.18);
+
+  /* --- Layout --- */
+  --header-height: 56px;
+  --content-max: 760px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+
+  /* --- Movimento --- */
+  --transition-fast: 140ms ease;
+  --transition-base: 220ms ease;
+  --z-header: 100;
+  --z-overlay: 500;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Superficies no escuro: preto puro como o modo palco do iOS. */
+    --bg: #000000;
+    --bg-elevated: #1c1c1e;
+    --bg-secondary: #1c1c1e;
+    --bg-tertiary: #2c2c2e;
+    --bg-grouped: #000000;
+    --bg-overlay: rgba(0, 0, 0, 0.6);
+
+    --text: #ffffff;
+    --text-secondary: #a1a1a6;
+    --text-tertiary: #6c6c70;
+
+    --accent: #0a84ff;
+    --accent-hover: #409cff;
+    --danger: #ff453a;
+
+    --separator: rgba(84, 84, 88, 0.36);
+    --separator-strong: rgba(84, 84, 88, 0.6);
+    --fill: rgba(120, 120, 128, 0.24);
+    --fill-strong: rgba(120, 120, 128, 0.38);
+    --fill-subtle: rgba(120, 120, 128, 0.12);
+
+    --accent-soft: rgba(10, 132, 255, 0.22);
+    --danger-soft: rgba(255, 59, 48, 0.22);
+    --success-soft: rgba(52, 199, 89, 0.22);
+    --warning-soft: rgba(255, 159, 10, 0.22);
+
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.5);
+    --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.6);
+  }
+}
