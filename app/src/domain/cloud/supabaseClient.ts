@@ -33,8 +33,13 @@ export function getSupabaseClient(): SupabaseClient | null {
   return client;
 }
 
-/** URL de retorno do magic link (raiz do app, sem o hash do router). */
+/**
+ * URL de retorno do magic link (raiz do app, sem o hash do router).
+ * Usa o diretório atual do pathname, não BASE_URL: no build ele é relativo
+ * ('./') e apontaria para a raiz do domínio, fora da subpasta do Pages.
+ */
 export function authRedirectUrl(): string {
-  const base = import.meta.env.BASE_URL || '/';
-  return new URL(base, window.location.origin).href;
+  const { origin, pathname } = window.location;
+  const dir = pathname.slice(0, pathname.lastIndexOf('/') + 1) || '/';
+  return new URL(dir, origin).href;
 }
